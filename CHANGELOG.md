@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.3](https://github.com/gufranco/ip-vulture/compare/v2.0.2...v2.0.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** remove duplicate lockfile keys ([15f8654](https://github.com/gufranco/ip-vulture/commit/15f8654166797668de01a8f5010c7d48e2df578a))
+
 ## [2.0.2](https://github.com/gufranco/ip-vulture/compare/v2.0.1...v2.0.2) (2026-11-11)
 
 
