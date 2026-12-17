@@ -75,7 +75,7 @@ jobs:
             sleep 1
           done
           curl -fsS http://127.0.0.1:3000/__health
-          docker exec ip-vulture-ci id -u | grep -qv '^0$'
+          grep -qv '^0$' <<<"$(docker exec ip-vulture-ci id -u)"
           docker exec ip-vulture-ci node --version
 
       - name: Prove the wire shape survives inside the image
@@ -98,14 +98,14 @@ jobs:
           )
           printf '%s\n' "$HEAD"
 
-          printf '%s\n' "$HEAD" | sed -n '1p' | grep -qx 'HTTP/1.1 404 Not Found'
-          printf '%s\n' "$HEAD" | sed -n '2p' | grep -q '^Date: '
-          printf '%s\n' "$HEAD" | sed -n '3p' | grep -q '^Server: Apache'
-          printf '%s\n' "$HEAD" | sed -n '4p' | grep -q '^Content-Length: '
-          printf '%s\n' "$HEAD" | sed -n '5p' \
-            | grep -qx 'Content-Type: text/html; charset=iso-8859-1'
+          grep -qx 'HTTP/1.1 404 Not Found' <<<"$(sed -n '1p' <<<"$HEAD")"
+          grep -q '^Date: ' <<<"$(sed -n '2p' <<<"$HEAD")"
+          grep -q '^Server: Apache' <<<"$(sed -n '3p' <<<"$HEAD")"
+          grep -q '^Content-Length: ' <<<"$(sed -n '4p' <<<"$HEAD")"
+          grep -qx 'Content-Type: text/html; charset=iso-8859-1' \
+            <<<"$(sed -n '5p' <<<"$HEAD")"
 
-          if printf '%s\n' "$HEAD" | grep -qiE '^(connection|keep-alive|x-ratelimit)'; then
+          if grep -qiE '^(connection|keep-alive|x-ratelimit)' <<<"$HEAD"; then
             echo "the image leaked a framework header" >&2
             exit 1
           fi
