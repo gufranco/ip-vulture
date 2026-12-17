@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.4](https://github.com/gufranco/ip-vulture/compare/v2.0.3...v2.0.4) (2026-12-17)
+
+### Bug Fixes
+
+* **ci:** run semantic-release on current LTS node ([8e4ff76](https://github.com/gufranco/ip-vulture/commit/8e4ff76b9bfb4d2ea7ce67c1c2af30f0fbbc1815))
+
 ## [2.0.3](https://github.com/gufranco/ip-vulture/compare/v2.0.2...v2.0.3) (2026-12-16)
 
 
