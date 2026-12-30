@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.5](https://github.com/gufranco/ip-vulture/compare/v2.0.4...v2.0.5) (2026-12-30)
+
+### Bug Fixes
+
+* **deps:** bump @fastify/rate-limit from 11.3.0 to 11.3.1 in the fastify group ([#55](https://github.com/gufranco/ip-vulture/issues/55)) ([fc8e4c4](https://github.com/gufranco/ip-vulture/commit/fc8e4c4b0600552372328404b186689118c3beb7))
+* **deps:** bump the fastify group with 2 updates ([#47](https://github.com/gufranco/ip-vulture/issues/47)) ([77ef5a3](https://github.com/gufranco/ip-vulture/commit/77ef5a35e94f8b7c0a98ad514eb09ce9d7a6f691))
+
 ## [2.0.4](https://github.com/gufranco/ip-vulture/compare/v2.0.3...v2.0.4) (2026-12-17)
 
 ### Bug Fixes
